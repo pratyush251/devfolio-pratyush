@@ -1,0 +1,27 @@
+<!-- ===================== PORTFOLIO ASSISTANT ===================== -->
+      <div class="ai-chat-container">
+        <button class="ai-chat-toggle glow-primary" id="aiChatToggle" aria-label="Chat with Pratyush's Assistant">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chat-icon"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="close-icon" style="display: none;"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="ai-chat-window glass" id="aiChatWindow">
+          <div class="ai-chat-header">
+            <div class="ai-avatar"></div>
+            <div class="ai-status-info">
+              <h3>Pratyush's Assistant</h3>
+              <p><span class="status-dot green"></span> Portfolio Guide · Online</p>
+            </div>
+          </div>
+          <div class="ai-chat-messages" id="aiChatMessages">
+            <div class="message incoming">
+              Hi! I'm Pratyush's portfolio assistant. Ask me about his skills, projects, education, or how to get in touch!
+            </div>
+          </div>
+          <div class="ai-chat-input-area">
+            <input type="text" id="aiChatInput" placeholder="Ask something..." aria-label="Type message" />
+            <button id="aiChatSendBtn" aria-label="Send message">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>

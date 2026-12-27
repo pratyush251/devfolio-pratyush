@@ -1,0 +1,326 @@
+/* ===== ADDITIONAL INTERACTIVE FEATURES ===== */
+
+/* AI Chatbot Widget */
+.ai-chat-container {
+  position: fixed;
+  bottom: 5rem;
+  right: 2rem;
+  z-index: 100;
+  font-family: var(--font-sans);
+}
+
+.ai-chat-toggle {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--primary-fg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(37, 99, 235,0.3);
+  transition: transform 0.3s;
+}
+
+.ai-chat-toggle:hover {
+  transform: scale(1.1);
+}
+
+.ai-chat-toggle svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.ai-chat-window {
+  position: absolute;
+  bottom: 4.5rem;
+  right: 0;
+  width: 320px;
+  height: 420px;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transform: translateY(20px) scale(0.95);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  z-index: 99;
+}
+
+.ai-chat-window.active {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+  pointer-events: all;
+}
+
+.ai-chat-header {
+  padding: 1rem;
+  background: rgba(37, 99, 235, 0.1);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ai-avatar {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+  position: relative;
+}
+
+.ai-status-info h3 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.ai-status-info p {
+  font-size: 0.75rem;
+  color: var(--muted-fg);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.status-dot.green { background: #10b981; }
+
+.ai-chat-messages {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.message {
+  max-width: 85%;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.message.incoming {
+  background: var(--muted);
+  color: var(--foreground);
+  align-self: flex-start;
+  border-bottom-left-radius: 0.25rem;
+}
+
+.message.outgoing {
+  background: var(--primary);
+  color: var(--primary-fg);
+  align-self: flex-end;
+  border-bottom-right-radius: 0.25rem;
+  font-weight: 500;
+}
+
+.ai-chat-input-area {
+  padding: 0.75rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 0.5rem;
+}
+
+.ai-chat-input-area input {
+  flex: 1;
+  background: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 9999px;
+  padding: 0.5rem 1rem;
+  color: var(--foreground);
+  font-size: 0.8125rem;
+}
+
+.ai-chat-input-area input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.ai-chat-input-area button {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--primary-fg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.ai-chat-input-area button:hover {
+  background: var(--accent);
+}
+
+.ai-chat-input-area button svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Suggestion Chips */
+.ai-chat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.chip-btn {
+  padding: 0.3rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  background: rgba(37, 99, 235, 0.08);
+  color: var(--primary);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.chip-btn:hover {
+  background: rgba(37, 99, 235, 0.18);
+  border-color: var(--primary);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
+}
+
+.chip-btn:active {
+  transform: scale(0.96);
+}
+
+/* Web3 Live Dashboard */
+.web3-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.web3-card {
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.web3-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.web3-card-header h4 {
+  font-size: 0.875rem;
+  color: var(--muted-fg);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pulse-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  position: relative;
+}
+
+.pulse-indicator.green { background: #10b981; }
+.pulse-indicator.purple { background: #a78bfa; }
+
+.pulse-indicator::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid inherit;
+  border-color: currentColor;
+  opacity: 0.4;
+  animation: pulse-ring 1.5s cubic-bezier(0.215, 0.610, 0.355, 1) infinite;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.5); opacity: 0.8; }
+  100% { transform: scale(2); opacity: 0; }
+}
+
+.web3-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  color: var(--foreground);
+  margin-bottom: 0.25rem;
+}
+
+.web3-label {
+  font-size: 0.75rem;
+  color: var(--muted-fg);
+}
+
+/* Skills Radar Grid Wrapper */
+.skills-grid-wrapper {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.skills-chart-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .skills-grid-wrapper {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .skills-chart-container {
+    max-width: 300px;
+  }
+}
+
+/* Matrix Code-Breaker Unlocked Theme */
+[data-theme="matrix"] {
+  --bg: #000000;
+  --bg-card: #050d05;
+  --foreground: #00ff00;
+  --muted: #021a02;
+  --muted-fg: #39aa39;
+  --border: #00ff0033;
+  --primary: #00ff00;
+  --primary-fg: #000000;
+  --secondary: #00aa00;
+  --accent: #55ff55;
+  --gradient-primary: linear-gradient(135deg, #00ff00 0%, #008800 100%);
+  --shadow-glow: 0 0 30px rgba(0, 255, 0, 0.2);
+}
+
+[data-theme="matrix"] .btn-primary,
+[data-theme="matrix"] .glow-primary {
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.4);
+}
+
+[data-theme="matrix"] .terminal {
+  border-color: #00ff00;
+  box-shadow: 0 0 20px rgba(0,255,0,0.2);
+}
+

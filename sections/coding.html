@@ -1,0 +1,104 @@
+<section id="coding" class="section">
+  <div style="max-width: 42rem; margin-bottom: 3rem">
+    <p class="section-label">// 04 Coding Profile &amp; DSA</p>
+    <h2 class="section-title">
+      Problem <span class="text-gradient">Solving</span> &amp; Algorithms
+    </h2>
+    <p class="section-subtitle" style="font-size: 0.95rem; color: var(--muted-fg); margin-top: 0.5rem;">
+      Tracking consistent DSA practice on LeetCode along with an interactive algorithm playground.
+    </p>
+  </div>
+
+  <div class="coding-grid">
+    <!-- COLUMN 1: LeetCode Profile Card -->
+    <div class="coding-sidebar fade-up">
+      <div class="neon-card coding-profile-card">
+        <div class="profile-header">
+          <div class="profile-icon leetcode-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+              <path d="M16.102 17.93l-2.697 2.607c-.466.467-1.111.662-1.744.49a2.534 2.534 0 0 1-1.704-1.748c-.058-.258-.073-.534-.047-.797c.047-.47.252-.93.615-1.293l2.854-2.76a.747.747 0 0 0 0-1.077c-.3-.292-.782-.292-1.082 0l-3.81 3.687a4.983 4.983 0 0 0-1.543 3.639c0 1.35.532 2.63 1.488 3.568A4.97 4.97 0 0 0 12.06 24c1.272 0 2.507-.48 3.447-1.39l3.054-2.95a.747.747 0 0 0 0-1.073c-.3-.296-.782-.296-1.082-.01zM22 6.03a4.992 4.992 0 0 0-1.503-3.64C19.544 1.45 18.257 1 16.946 1c-1.301 0-2.562.457-3.513 1.39l-9.52 9.217a4.926 4.926 0 0 0-1.425 3.541c-.015 1.328.47 2.604 1.385 3.535a4.966 4.966 0 0 0 3.5 1.455c1.31 0 2.57-.46 3.52-1.39l7.394-7.147a2.016 2.016 0 0 0 .602-1.46c.007-.552-.2-1.086-.59-1.47a2.062 2.062 0 0 0-2.932 0l-5.244 5.07c-.3.29-.785.29-1.085 0a.747.747 0 0 1 0-1.077l5.244-5.07a3.52 3.52 0 0 1 2.5-1.02c.94 0 1.83.37 2.49 1.02a3.551 3.551 0 0 1 .006 4.985l-7.39 7.15c-.65.63-1.51.98-2.42.98-.9 0-1.76-.35-2.41-.975a3.473 3.473 0 0 1-.97-2.482c-.01-1.03.385-1.928.98-2.518l9.52-9.21c.64-.62 1.5-1.002 2.4-1.002c.91 0 1.77.36 2.42.985A3.486 3.486 0 0 1 22 6.03z"/>
+            </svg>
+          </div>
+          <div class="profile-title">
+            <h3>LeetCode</h3>
+            <a href="https://leetcode.com/u/Pratyush_Singh_/" target="_blank" rel="noreferrer" class="profile-handle">@Pratyush_Singh_ ↗</a>
+          </div>
+        </div>
+
+        <div class="profile-stats">
+          <div class="stats-circle-container">
+            <svg class="stats-circle-svg" viewBox="0 0 36 36">
+              <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+              <path class="circle-progress lc-progress" stroke-dasharray="3, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+            </svg>
+            <div class="stats-circle-text">
+              <span class="solved-count" id="lc-total-solved">99</span>
+              <span class="solved-label">Solved</span>
+            </div>
+          </div>
+
+          <div class="stats-bars">
+            <div class="stat-bar-group">
+              <div class="bar-info"><span>Easy</span><span class="lc-easy-count"><span id="lc-easy-solved">39</span></span></div>
+              <div class="bar-track"><div class="bar-fill easy" id="lc-easy-bar" style="width: 4.5%"></div></div>
+            </div>
+            <div class="stat-bar-group">
+              <div class="bar-info"><span>Medium</span><span class="lc-med-count"><span id="lc-medium-solved">49</span></span></div>
+              <div class="bar-track"><div class="bar-fill medium" id="lc-medium-bar" style="width: 2.8%"></div></div>
+            </div>
+            <div class="stat-bar-group">
+              <div class="bar-info"><span>Hard</span><span class="lc-hard-count"><span id="lc-hard-solved">11</span></span></div>
+              <div class="bar-track"><div class="bar-fill hard" id="lc-hard-bar" style="width: 1.5%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COLUMN 2: Code Playground IDE -->
+    <div class="coding-playground-container fade-up delay-1">
+      <div class="neon-card ide-editor-card">
+        <div class="ide-header">
+          <div class="ide-controls">
+            <span class="mac-btn red"></span>
+            <span class="mac-btn yellow"></span>
+            <span class="mac-btn green"></span>
+          </div>
+          <div class="ide-selectors">
+            <select id="playgroundProblem" class="ide-select" aria-label="Select Coding Problem">
+              <option value="twosum">Two Sum (Arrays &amp; HashMaps)</option>
+              <option value="validparentheses">Valid Parentheses (Stacks)</option>
+              <option value="reverseList">Reverse Linked List (Pointers)</option>
+            </select>
+            <select id="playgroundLang" class="ide-select" aria-label="Select Language">
+              <option value="java">Java</option>
+              <option value="python">Python</option>
+              <option value="cpp">C++</option>
+            </select>
+          </div>
+          <button id="runPlaygroundBtn" class="btn-run-code">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+              <path d="M5 3l14 9-14 9V3z"/>
+            </svg>
+            Run Code
+          </button>
+        </div>
+
+        <div class="ide-body">
+          <div class="ide-line-numbers" id="ideLineNumbers">1<br>2<br>3<br>4<br>5</div>
+          <textarea id="ideCodeEditor" class="ide-textarea" spellcheck="false" autocomplete="off"></textarea>
+        </div>
+
+        <div class="ide-terminal">
+          <div class="terminal-header">
+            <span class="terminal-title">Console Output</span>
+            <span class="terminal-status" id="terminalStatus">Status: Ready</span>
+          </div>
+          <div class="terminal-content" id="terminalContent">
+            <span class="terminal-prompt">&gt; </span>Click "Run Code" to simulate execution against sample test cases.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

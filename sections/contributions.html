@@ -1,0 +1,81 @@
+<!-- ===================== CONTRIBUTIONS ===================== -->
+      <section class="section" style="padding-top: 5rem">
+        <div class="contributions-header">
+          <div>
+            <p class="section-label">// contributions</p>
+            <h2 class="section-title" style="font-size: 1.5rem">
+              <span id="contribCount">—</span> contributions in the last year
+            </h2>
+            <p class="contributions-subtitle" style="font-size: 0.875rem; color: var(--muted-fg); margin-top: 0.5rem; max-width: 32rem;">
+              Telemetry of active builds. Real-time commits, model updates, and open-source contributions over the past 365 days.
+            </p>
+          </div>
+          <a
+            href="https://github.com/pratyush251"
+            target="_blank"
+            rel="noreferrer"
+            class="contributions-link"
+            >@pratyush251 ↗</a
+          >
+        </div>
+        <div
+          class="neon-card corner-frame contributions-graph fade-up"
+          id="contribGraph"
+        >
+          <div class="contrib-grid" id="contribGrid"></div>
+          <div class="contrib-legend-footer">
+            <span class="contrib-status">Activity status: Live sync</span>
+            <div class="contrib-legend">
+              <span>Less</span>
+              <div class="contrib-legend-cell level-0"></div>
+              <div class="contrib-legend-cell level-1"></div>
+              <div class="contrib-legend-cell level-2"></div>
+              <div class="contrib-legend-cell level-3"></div>
+              <div class="contrib-legend-cell level-4"></div>
+              <span>More</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Activity Feed -->
+        <div class="neon-card activity-log-card fade-up" style="margin-top: 2rem; padding: 1.5rem;">
+          <h3 class="activity-log-title" style="font-size: 1rem; font-family: var(--font-mono); color: var(--primary); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+            <span class="pulse-indicator green" style="width: 6px; height: 6px;"></span>
+            Recent activity logs
+          </h3>
+          <div class="activity-log-terminal" id="activityLogTerminal" style="font-family: var(--font-mono); font-size: 0.8125rem; line-height: 1.5; color: var(--muted-fg); max-height: 120px; overflow-y: auto;">
+            <!-- Log entries loaded dynamically -->
+          </div>
+        </div>
+
+        <!-- Web3 Gas & TPS Live Monitor -->
+        <!-- AI & Web Inference Performance Monitor -->
+        <div class="web3-dashboard fade-up" style="margin-top: 2rem;">
+          <div class="web3-grid">
+            <div class="neon-card web3-card">
+              <div class="web3-card-header">
+                <h4>Gemini Latency</h4>
+                <span class="pulse-indicator green"></span>
+              </div>
+              <div class="web3-value" id="geminiLatency">-- ms</div>
+              <p class="web3-label">API Inference Response Time</p>
+            </div>
+            <div class="neon-card web3-card">
+              <div class="web3-card-header">
+                <h4>Token Throughput</h4>
+                <span class="pulse-indicator green"></span>
+              </div>
+              <div class="web3-value" id="tokenThroughput">-- tok/s</div>
+              <p class="web3-label">Live model generation speed</p>
+            </div>
+            <div class="neon-card web3-card">
+              <div class="web3-card-header">
+                <h4>API Success Rate</h4>
+                <span class="pulse-indicator purple"></span>
+              </div>
+              <div class="web3-value" id="apiSuccess">-- %</div>
+              <p class="web3-label">Global server uptime status</p>
+            </div>
+          </div>
+        </div>
+      </section>

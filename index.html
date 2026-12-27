@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pratyush Kumar Singh — Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Pratyush Kumar Singh, a Computer Science student building scalable full-stack and AI-powered applications."
+    />
+    <meta name="author" content="Pratyush Kumar Singh" />
+    <meta property="og:title" content="Pratyush Kumar Singh — Software Developer" />
+    <meta
+      property="og:description"
+      content="Building scalable full-stack and AI-powered applications with FastAPI, React, Next.js, and LLMs."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=7" />
+  </head>
+  <body>
+    <div id="scroll-progress"></div>
+    <main>
+      <div data-include="sections/navigation.html"></div>
+
+      <!-- ===================== HERO ===================== -->
+      <section id="top" class="hero">
+        <div class="hero-bg-layers">
+          <canvas id="hero-canvas" style="position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0.45;"></canvas>
+          <div style="position: absolute; inset: 0; background: var(--gradient-radial); z-index: 2;"></div>
+        </div>
+        <div class="hero-content" style="position: relative; z-index: 10;">
+          <h1 class="fade-up">
+            Hi, I am <span class="text-gradient">Pratyush</span><br />
+            <span class="muted">Kumar Singh</span>
+          </h1>
+          <p class="hero-subtitle fade-up delay-1">
+            <span id="typewriter" style="font-weight: 600; color: var(--primary);">Full-Stack Developer</span><span class="cursor">_</span><br />
+            4th-year Computer Science student at
+            <span class="highlight">Bangalore Institute of Technology</span>,
+            building scalable full-stack and AI-powered applications.
+          </p>
+          <div class="hero-cta fade-up delay-2">
+            <a href="#projects" class="btn-primary glow-primary">
+              View projects
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn-secondary glass">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              Contact me
+            </a>
+            <button id="openResume" class="btn-secondary glass">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/>
+                <path d="M14 2v6h6"/>
+                <path d="M12 18v-6"/>
+                <path d="m9 15 3 3 3-3"/>
+              </svg>
+              Resume
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div data-include="sections/about.html"></div>
+
+      <div data-include="sections/skills.html"></div>
+
+      <div data-include="sections/timeline.html"></div>
+
+      <div data-include="sections/coding.html"></div>
+
+      <div data-include="sections/projects.html"></div>
+
+      <div data-include="sections/blog.html"></div>
+
+      <!-- ===================== CONTACT ===================== -->
+      <section id="contact" class="section">
+        <p class="section-label">// 07 Contact</p>
+        <h2 class="section-title">
+          Let's build <span class="text-gradient">something</span> together.
+        </h2>
+
+        <div class="contact-grid">
+          <div>
+            <p class="contact-text">
+              I'm open to Software Development Engineer internships, full-time roles,
+              and project collaborations. Feel free to reach out anytime.
+            </p>
+
+            <div class="contact-info">
+              <a href="mailto:pratyush13032006@gmail.com" class="connect-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                pratyush13032006@gmail.com
+              </a>
+
+              <a href="tel:+918789464246" class="connect-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                +91 8789464246
+              </a>
+
+              <a href="#" class="connect-link" onclick="return false;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                Bengaluru, India
+              </a>
+
+              <a href="https://github.com/pratyush251" target="_blank" rel="noreferrer" class="connect-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+                  <path d="M9 18c-4.51 2-5-2-7-2"/>
+                </svg>
+                github.com/pratyush251
+              </a>
+
+              <a href="https://linkedin.com/in/pratyush-singh-32a474189/" target="_blank" rel="noreferrer" class="connect-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect width="4" height="12" x="2" y="9"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+                linkedin.com/in/pratyush-singh-32a474189
+              </a>
+            </div>
+          </div>
+
+          <div id="connectWidget" class="connect-panel neon-card" style="padding: 2rem; border-radius: 0.875rem;" data-email="pratyush13032006@gmail.com">
+            <div class="form-group">
+              <label class="form-label" for="name">Name</label>
+              <input class="form-input" type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Email</label>
+              <input class="form-input" type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-textarea" id="message" name="message" placeholder="Your message..." required></textarea>
+            </div>
+            <button type="button" id="submitConnectBtn" class="submit-btn glow-primary">
+              <span>Send message</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m22 2-7 20-4-9-9-4Z"/>
+                <path d="M22 2 11 13"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div data-include="sections/footer.html"></div>
+
+      <div data-include="sections/resume.html"></div>
+
+      <!-- ===================== PORTFOLIO ASSISTANT ===================== -->
+      <div class="ai-chat-container">
+        <button class="ai-chat-toggle glow-primary" id="aiChatToggle" aria-label="Chat with Pratyush's Assistant">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chat-icon"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="close-icon" style="display: none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        <div class="ai-chat-window glass" id="aiChatWindow">
+          <div class="ai-chat-header">
+            <div class="ai-avatar"></div>
+            <div class="ai-status-info">
+              <h3>Pratyush's Assistant</h3>
+              <p><span class="status-dot green"></span> Portfolio Guide · Online</p>
+            </div>
+          </div>
+          <div class="ai-chat-messages" id="aiChatMessages">
+            <div class="message incoming">
+              Hi! I'm Pratyush's portfolio assistant. Ask me about his skills, projects, education, or how to get in touch!
+            </div>
+          </div>
+          <div class="ai-chat-chips" id="aiChatChips">
+            <button class="chip-btn" data-query="Who is Pratyush?">About</button>
+            <button class="chip-btn" data-query="What are his projects?">Projects</button>
+            <button class="chip-btn" data-query="Tell me about his skills">Skills</button>
+            <button class="chip-btn" data-query="Tell me about his education">Education</button>
+            <button class="chip-btn" data-query="What is his LeetCode profile?">LeetCode</button>
+            <button class="chip-btn" data-query="How can I contact him?">Contact</button>
+          </div>
+          <div class="ai-chat-input-area">
+            <input type="text" id="aiChatInput" placeholder="Ask something..." aria-label="Type message" />
+            <button id="aiChatSendBtn" aria-label="Send message">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="script.js?v=15"></script>
+  </body>
+</html>
