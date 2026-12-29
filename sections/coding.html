@@ -5,12 +5,11 @@
       Problem <span class="text-gradient">Solving</span> &amp; Algorithms
     </h2>
     <p class="section-subtitle" style="font-size: 0.95rem; color: var(--muted-fg); margin-top: 0.5rem;">
-      Tracking consistent DSA practice on LeetCode along with an interactive algorithm playground.
+      Tracking consistent DSA practice on LeetCode.
     </p>
   </div>
 
   <div class="coding-grid">
-    <!-- COLUMN 1: LeetCode Profile Card -->
     <div class="coding-sidebar fade-up">
       <div class="neon-card coding-profile-card">
         <div class="profile-header">
@@ -50,52 +49,6 @@
               <div class="bar-info"><span>Hard</span><span class="lc-hard-count"><span id="lc-hard-solved">11</span></span></div>
               <div class="bar-track"><div class="bar-fill hard" id="lc-hard-bar" style="width: 1.5%"></div></div>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- COLUMN 2: Code Playground IDE -->
-    <div class="coding-playground-container fade-up delay-1">
-      <div class="neon-card ide-editor-card">
-        <div class="ide-header">
-          <div class="ide-controls">
-            <span class="mac-btn red"></span>
-            <span class="mac-btn yellow"></span>
-            <span class="mac-btn green"></span>
-          </div>
-          <div class="ide-selectors">
-            <select id="playgroundProblem" class="ide-select" aria-label="Select Coding Problem">
-              <option value="twosum">Two Sum (Arrays &amp; HashMaps)</option>
-              <option value="validparentheses">Valid Parentheses (Stacks)</option>
-              <option value="reverseList">Reverse Linked List (Pointers)</option>
-            </select>
-            <select id="playgroundLang" class="ide-select" aria-label="Select Language">
-              <option value="java">Java</option>
-              <option value="python">Python</option>
-              <option value="cpp">C++</option>
-            </select>
-          </div>
-          <button id="runPlaygroundBtn" class="btn-run-code">
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
-              <path d="M5 3l14 9-14 9V3z"/>
-            </svg>
-            Run Code
-          </button>
-        </div>
-
-        <div class="ide-body">
-          <div class="ide-line-numbers" id="ideLineNumbers">1<br>2<br>3<br>4<br>5</div>
-          <textarea id="ideCodeEditor" class="ide-textarea" spellcheck="false" autocomplete="off"></textarea>
-        </div>
-
-        <div class="ide-terminal">
-          <div class="terminal-header">
-            <span class="terminal-title">Console Output</span>
-            <span class="terminal-status" id="terminalStatus">Status: Ready</span>
-          </div>
-          <div class="terminal-content" id="terminalContent">
-            <span class="terminal-prompt">&gt; </span>Click "Run Code" to simulate execution against sample test cases.
           </div>
         </div>
       </div>
